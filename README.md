@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently interning at Perksmania PH<br>Learning how to grow as a developer
+Agentic Front End Developer, currently undertaking an internship program at GenWatt PH.
 
 
 ## 🌐 Socials:
