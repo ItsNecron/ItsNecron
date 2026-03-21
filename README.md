@@ -1,5 +1,5 @@
 # 💫 About Me:
-Agentic Front End Developer, currently undertaking an internship program at GenWatt PH.
+Front End Developer focusing on frontend development with the help of agentic tools, currently undertaking an internship program at GenWatt PH.
 
 
 ## 🌐 Socials:
